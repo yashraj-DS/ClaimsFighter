@@ -674,7 +674,7 @@ document.addEventListener('click',e=>{
 });
 $('docs').addEventListener('change',e=>{const k=+e.target.dataset.k;e.target.checked?docOn.add(k):docOn.delete(k);docRing()});
 $('tg').addEventListener('keydown',e=>{if(!/^Arrow/.test(e.key))return;e.preventDefault();const n=TYPES.length,d=(e.key==='ArrowRight'||e.key==='ArrowDown')?1:n-1;cur=(cur+d)%n;renderTypes();$('tg').children[cur].focus()});
-const ENDPOINT='https://script.google.com/macros/s/AKfycbwiEFP0A7KmjiWumbmdii2GKUxt_DphInxRe8R2b_k6gNYS407BKVdLy8nvEYvdWNoy-g/exec';
+const ENDPOINT='https://script.google.com/macros/s/AKfycby6QfYs0ANhWcIVzeJfTJMo9sOnqJgfRjaYlhFtP9e2lE8NID8_9U0FZrB9JqAreVQizg/exec';
 const MAX_TOTAL=15*1024*1024;
 const MSG={big:['Files are too large (max 15 MB in total). Please remove some or send them on WhatsApp.','फ़ाइलें बहुत बड़ी हैं (कुल 15 MB तक)। कुछ फ़ाइलें हटाएं या WhatsApp पर भेजें।'],
  fail:['Could not send right now. Please try again, or message us on WhatsApp.','अभी भेज नहीं पाए। कृपया दोबारा कोशिश करें या WhatsApp पर मैसेज करें।'],
